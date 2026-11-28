@@ -1,8 +1,11 @@
 # Windows Workarounds
 
-Recopilación personal de workarounds, scripts y configuraciones para Windows.
+Acá guardo scripts, arreglos y configuraciones que fui haciendo en mi PC con Windows para no volver a perder tiempo si formateo o algo se rompe.
 
-- [obs-background-workflows](./obs-background-workflows/) — Automatización de fondos para OBS en Windows (CPU y NVIDIA RTX).
-- [minecraftmods](./minecraftmods/) — Catálogo de mods, resource packs y shaders por versión de Minecraft.
-- [openrgb-scripts](./openrgb-scripts/) — Scripts para controlar luces RGB en Windows con OpenRGB.
-- [windows-n-camera-workaround](./windows-n-camera-workaround/) — Solución para webcams en Windows N (Media Feature Pack).
+## Índice
+
+- [obs-background-workflows](./obs-background-workflows/) — Quitar el fondo de la webcam en OBS usando CPU o NVIDIA RTX sin abrir NVIDIA Broadcast.
+- [windows-n-camera-workaround](./windows-n-camera-workaround/) — Arreglar la webcam en Windows N cuando falla Media Feature Pack (`0x800f0991`).
+- [openrgb-scripts](./openrgb-scripts/) — Mis scripts de OpenRGB para dejar las luces de mi PC en blanco y evitar bugs de Gigabyte/Asus.
+- [mediaai-local-studio](./mediaai-local-studio/) — Notas de mi estudio local de imagen, voz, música y video con IA en 8 GB de VRAM.
+- [minecraftmods](./minecraftmods/) — Mis listas de mods, texturas y shaders por versión de Minecraft.
